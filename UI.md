@@ -1,5 +1,3 @@
-# 構成
-
 前の仕様案は[ここ](https://drive.google.com/file/d/1iydlB3-09NcgKAlIQ5TaCn18eHg2fpg1/view?usp=sharing)だが、最新の仕様はこのページのものを参照するように。
 
 # コンポーネント
