@@ -2,4 +2,4 @@
 
 - [UI](UI)
 
-- [Game Scene](Game Scene)
+- [GameScene](Game Scene)
