@@ -1,1 +1,1 @@
-Welcome to the PRNL-Alpha01 wiki!
+- [画面遷移](画面遷移)
