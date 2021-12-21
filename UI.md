@@ -1,4 +1,4 @@
-前の仕様案は[ここ](https://drive.google.com/file/d/1iydlB3-09NcgKAlIQ5TaCn18eHg2fpg1/view?usp=sharing)だが、最新の仕様はこのページのものを参照するように。
+前の仕様案は[ここ](https://docs.google.com/presentation/d/1QzC-G22vgYmJ6TBESRY0MmM0sfZAJ3ZiIc94t1C22Zc/edit)だが、最新の仕様はこのページのものを参照するように。
 
 # コンポーネント
 
@@ -17,7 +17,7 @@
 
 全部でタイトル画面、プレイ画面、スコア画面がある。画面遷移は以下の通り。
 
-【遷移図をここに挿入】
+![](https://i.imgur.com/9NNtVOO.png)
 
 ## タイトル画面
 
