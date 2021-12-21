@@ -1,3 +1,5 @@
+画面サイズは 1280x720。
+
 前の仕様案は[ここ](https://docs.google.com/presentation/d/1QzC-G22vgYmJ6TBESRY0MmM0sfZAJ3ZiIc94t1C22Zc/edit)だが、最新の仕様はこのページのものを参照するように。
 
 # コンポーネント
