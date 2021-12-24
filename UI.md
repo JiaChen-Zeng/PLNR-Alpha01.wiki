@@ -30,7 +30,7 @@
 # 画面
 
 0タイトル画面
-![](https://user-images.githubusercontent.com/87790609/147337839-3208e7be-e080-4a46-b1e7-8b2d8b50522a.png)
+![](https://user-images.githubusercontent.com/87790609/147358822-e6e5266b-8c03-4d89-aabb-d880546bf926.png)
 
 注意ポップアップ
 ![](https://user-images.githubusercontent.com/87790609/147336408-84931926-a8aa-47c6-b5b9-ffdb95212bbc.png)
@@ -42,6 +42,7 @@
 ![](https://user-images.githubusercontent.com/87790609/147352628-b04252ae-6930-4679-b3a4-873cbfaa6ef7.png)
 
 3ゲームオーバー
+![](https://user-images.githubusercontent.com/87790609/147358551-43a00eba-a55b-45da-bd20-71291b9ecc78.png)
 
 4ポーズウィンドウ
 ![](https://user-images.githubusercontent.com/87790609/147356859-e9ff229b-d85c-4fb7-8426-7f5319bac6a4.png)
