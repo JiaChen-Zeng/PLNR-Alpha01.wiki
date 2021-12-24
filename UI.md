@@ -29,7 +29,7 @@
 ![](https://user-images.githubusercontent.com/87790609/147357093-b91678fe-b37b-45e1-b4cc-0b2261fdc8cd.png)
 # 画面
 
-タイトル画面
+0タイトル画面
 ![](https://user-images.githubusercontent.com/87790609/147337839-3208e7be-e080-4a46-b1e7-8b2d8b50522a.png)
 
 注意ポップアップ
