@@ -17,3 +17,5 @@
 ![](https://user-images.githubusercontent.com/87790609/147319974-9fb6baa1-a26f-4def-9f04-0d9bf96a622e.png)
 
 # 演出
+・ゲームクリア演出
+・ステージクリア演出
