@@ -17,7 +17,7 @@
 - ゲームスタートからの時間を表示
 - ポーズボタン
 
-> 3、ゲーム終了画面：優先度中
+> 3、ゲームオーバー画面：優先度中
 - タイトル画面へ戻るボタン
 - リトライボタン
 - 登った高さの表示
@@ -35,11 +35,16 @@
 注意ポップアップ
 ![](https://user-images.githubusercontent.com/87790609/147336408-84931926-a8aa-47c6-b5b9-ffdb95212bbc.png)
 
-クレジット画面
-![](https://user-images.githubusercontent.com/87790609/147338441-d37695df-c8a8-45b1-a627-92bccfa9c7cb.png)
+1クレジットウィンドウ
+![](https://user-images.githubusercontent.com/87790609/147352626-e677e259-4f1f-491a-b8e1-fb02e51474c0.png)
 
-ゲーム画面
-![](https://user-images.githubusercontent.com/87790609/147319974-9fb6baa1-a26f-4def-9f04-0d9bf96a622e.png)
+2ゲーム画面
+![](https://user-images.githubusercontent.com/87790609/147352628-b04252ae-6930-4679-b3a4-873cbfaa6ef7.png)
+
+3ゲームオーバー
+
+4ポーズウィンドウ
+![](https://user-images.githubusercontent.com/87790609/147356859-e9ff229b-d85c-4fb7-8426-7f5319bac6a4.png)
 
 # 演出
 ・ゲームクリア演出
