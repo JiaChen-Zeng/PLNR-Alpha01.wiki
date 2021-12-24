@@ -1,7 +1,7 @@
 # 共通
 
 # 画面構成と遷移
-![](https://user-images.githubusercontent.com/87790609/147356185-5b53832b-e133-4f81-8d80-805c2f7a0978.png)
+![](https://user-images.githubusercontent.com/87790609/147357093-b91678fe-b37b-45e1-b4cc-0b2261fdc8cd.png)
 # 画面
 
 タイトル画面
