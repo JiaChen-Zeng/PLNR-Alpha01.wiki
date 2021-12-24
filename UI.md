@@ -1,5 +1,7 @@
 # 共通
 
+# 画面構成と遷移
+
 # 画面
 
 タイトル画面
@@ -13,3 +15,5 @@
 
 ゲーム画面
 ![](https://user-images.githubusercontent.com/87790609/147319974-9fb6baa1-a26f-4def-9f04-0d9bf96a622e.png)
+
+# 演出
