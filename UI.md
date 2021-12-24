@@ -6,3 +6,4 @@
 ![](https://user-images.githubusercontent.com/87790609/147337839-3208e7be-e080-4a46-b1e7-8b2d8b50522a.png)
 
 ゲーム画面
+![](https://user-images.githubusercontent.com/87790609/147319974-9fb6baa1-a26f-4def-9f04-0d9bf96a622e.png)
